@@ -21,16 +21,16 @@ npm run release
 5) Update the release notes at https://github.com/handsontable/angular-handsontable/releases.
 
 # Docs
-Source branch for documentation is `gh-pages-src`. This Angular app uses angular-cli to serving and building. 
+Source branch for the documentation is `gh-pages-src`. This `Angular` app uses `angular-cli` to serving files and building the `dist` directory. 
 To release a new version of documentation:
 
-1) Make changes into the `gh-pages-src` branch.
+1) Make changes on the `gh-pages-src` branch.
 
-2) Make sure everything works well, preview changes using `npm run start`
+2) Make sure everything works well, using `npm run start -- --open`
 
 3) Push your changes on the `gh-pages-src` branch.
 
-4) Deploy changes into the `gh-pages` branch:
+4) Deploy changes to the `gh-pages` branch:
 ```bash
 npm run deploy
 ```
