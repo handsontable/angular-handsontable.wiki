@@ -16,7 +16,7 @@ If you are logged as `handsoncode` then you can generate release.
 npm run release
 ```
 
-4) Make sure the branches `master`, `develop` and [npmjs](https://www.npmjs.com/package/hot-builder) are all updated with the latest version.
+4) Make sure the branches `master`, `develop` and [npmjs](https://www.npmjs.com/package/angular-handsontable) are all updated with the latest version.
 
 5) Update the release notes at https://github.com/handsontable/angular-handsontable/releases.
 
